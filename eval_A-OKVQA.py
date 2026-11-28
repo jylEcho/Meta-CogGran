@@ -506,7 +506,7 @@ def main():
     parser.add_argument("--model", type=str, required=True)
     parser.add_argument("--model_type", type=str, choices=["qwen2p5_vl", "llava"], required=True)
     parser.add_argument("--dataset_dir", type=str, required=True)
-    parser.add_argument("--num_samples", type=int, default=20)
+    parser.add_argument("--num_samples", type=int, default=1000)
     parser.add_argument("--max_new_tokens", type=int, default=64)
     parser.add_argument("--use_lora", type=str, default="NO",
                         help="Whether to use LoRA adapter when loading LLaVA model.")
